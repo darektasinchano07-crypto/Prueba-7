@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala Studio | Interior design, hung like a gallery (concept project)</title>
+<meta name="description" content="Sala Studio is a fictional London interior design studio, presented as an art gallery. Three designers, three rooms, nine works. Concept project by Kairo Labs.">
+<meta name="theme-color" content="#F7F5F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="top__name" href="#top">Sala Studio</a>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#studio">Studio</a>
+      <a href="#designers">Designers</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="cover" id="top" data-wall="white" aria-labelledby="cover-title">
+      <div class="cover__photo"><img src="images/hero-gallery-room-720.webp" srcset="images/hero-gallery-room-720.webp 720w, images/hero-gallery-room-1600.webp 1600w" sizes="(min-width:900px) 58vw, 100vw" width="1600" height="2397" alt="White panelled room with a sculpture on a plinth, a dark sofa and a worn parquet floor" fetchpriority="high"></div>
+      <div class="cover__text">
+        <h1 id="cover-title">Sala Studio</h1>
+        <p>Interiors by three London designers, hung like pictures in a gallery.</p>
+        <a class="button" href="#designers" data-enter>Enter the gallery</a>
+      </div>
+    </section>
+
+    <section class="studio" id="studio" data-wall="white" aria-labelledby="studio-title">
+      <div class="studio__text">
+        <h2 id="studio-title">We design rooms the way a curator hangs a show.</h2>
+        <p>Choose carefully, leave space, and light it well. Sala is a small interior design studio in Bermondsey, run by three designers who agree on almost nothing except that.</p>
+        <p>Each of them has a room here. Walk through, see whose work you stop in front of, and start there.</p>
+        <p class="note">Sala Studio is a concept project by Kairo Labs. The studio, its designers and its projects are invented.</p>
+      </div>
+      <div class="studio__photo"><img src="images/studio-samples-720.webp" srcset="images/studio-samples-720.webp 720w, images/studio-samples-1600.webp 1600w" sizes="(min-width:900px) 32vw, 72vw" width="1600" height="2400" alt="Two people leaning over a table of fabric books, paint charts and samples" loading="lazy" decoding="async"></div>
+    </section>
+
+    <div class="designers" id="designers">
+      <section class="lobby" data-wall="white" aria-labelledby="designers-title">
+        <h2 id="designers-title">The Designers</h2>
+        <ol class="lobby__list"><li><a href="#room-industrial"><span>Room 1</span><span>Industrial</span><span>Ruan Calder</span></a></li><li><a href="#room-japandi"><span>Room 2</span><span>Japandi</span><span>Idris Halden</span></a></li><li><a href="#room-contemporary-classic"><span>Room 3</span><span>Contemporary Classic</span><span>Elise Marrow</span></a></li></ol>
+      </section>
+      <section class="room room--industrial" id="room-industrial" data-wall="industrial" aria-labelledby="h-industrial">
+        <h3 id="h-industrial"><span>Room 1</span> Industrial</h3>
+        <div class="designer">
+          <div class="designer__portrait"><img src="images/designer-ruan-calder-720.webp" srcset="images/designer-ruan-calder-720.webp 720w, images/designer-ruan-calder-1600.webp 1600w" sizes="(min-width:900px) 24vw, 58vw" width="1600" height="2000" alt="Portrait of a man in a black roll-neck, his face crossed by window shadows" loading="lazy" decoding="async"></div>
+          <div class="designer__text">
+            <h4>Ruan Calder</h4>
+            <p>Ruan trained as a joiner before he drew a single plan. He starts with what a building already has: brick, beams, old steel. Then he adds as little as he can.</p><p>His rooms are dark at the edges and warm in the middle.</p>
+            <p class="note">Example designer. Name and biography are invented.</p>
+          </div>
+        </div>
+        <ul class="hang">
+          <li class="work work--print-works">
+            <a class="work__link" href="#print-works" aria-haspopup="dialog">
+              <span class="frame"><img src="images/print-works-01-720.webp" srcset="images/print-works-01-720.webp 720w, images/print-works-01-1600.webp 1600w" sizes="(min-width:900px) 32vw, 82vw" width="1600" height="2400" alt="Long brick-walled living room with a wooden table, hanging shelves and a red rug" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>The Print Works</strong>
+                <span>2023, Bermondsey</span>
+                <span>Exposed brick, walnut, wool rug</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--map-room">
+            <a class="work__link" href="#map-room" aria-haspopup="dialog">
+              <span class="frame"><img src="images/map-room-01-720.webp" srcset="images/map-room-01-720.webp 720w, images/map-room-01-1600.webp 1600w" sizes="(min-width:900px) 48vw, 100vw" width="1600" height="1068" alt="Framed antique map above a black buttoned leather sofa on a brick wall" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>Map Room</strong>
+                <span>2021, Shoreditch</span>
+                <span>Reclaimed brick, black leather, blackened steel</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--graphite">
+            <a class="work__link" href="#graphite" aria-haspopup="dialog">
+              <span class="frame"><img src="images/graphite-01-720.webp" srcset="images/graphite-01-720.webp 720w, images/graphite-01-1600.webp 1600w" sizes="(min-width:900px) 40vw, 88vw" width="1600" height="1074" alt="Tabby cat asleep on a green velvet sofa, beside a dark kitchen and an oak-framed doorway" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>Graphite</strong>
+                <span>2024, Hackney Wick</span>
+                <span>Graphite panels, smoked oak, green velvet</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="room room--japandi" id="room-japandi" data-wall="japandi" aria-labelledby="h-japandi">
+        <h3 id="h-japandi"><span>Room 2</span> Japandi</h3>
+        <div class="designer">
+          <div class="designer__portrait"><img src="images/designer-idris-halden-720.webp" srcset="images/designer-idris-halden-720.webp 720w, images/designer-idris-halden-1600.webp 1600w" sizes="(min-width:900px) 24vw, 58vw" width="1600" height="2000" alt="Portrait of a smiling bearded man in a camel jacket and white shirt" loading="lazy" decoding="async"></div>
+          <div class="designer__text">
+            <h4>Idris Halden</h4>
+            <p>Idris spent six years with furniture makers in Copenhagen and Kyoto. He designs from the floor up, so his rooms make most sense when you are sitting down.</p><p>He will ask you to take three things out before he brings one in.</p>
+            <p class="note">Example designer. Name and biography are invented.</p>
+          </div>
+        </div>
+        <ul class="hang">
+          <li class="work work--low-light">
+            <a class="work__link" href="#low-light" aria-haspopup="dialog">
+              <span class="frame"><img src="images/low-light-01-720.webp" srcset="images/low-light-01-720.webp 720w, images/low-light-01-1600.webp 1600w" sizes="(min-width:900px) 48vw, 100vw" width="1600" height="1067" alt="Carved wooden stool with a sprig in a glass beside a white linen bed" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>Low Light</strong>
+                <span>2023, Peckham</span>
+                <span>Washed linen, solid elm, lime paint</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--quiet-pine">
+            <a class="work__link" href="#quiet-pine" aria-haspopup="dialog">
+              <span class="frame"><img src="images/quiet-pine-01-720.webp" srcset="images/quiet-pine-01-720.webp 720w, images/quiet-pine-01-1600.webp 1600w" sizes="(min-width:900px) 24vw, 66vw" width="1600" height="2400" alt="Round-backed wooden chair and pine cabinet under a framed drawing" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>Quiet Pine</strong>
+                <span>2022, Walthamstow</span>
+                <span>Untreated pine, bent plywood, undyed wool</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--one-branch">
+            <a class="work__link" href="#one-branch" aria-haspopup="dialog">
+              <span class="frame"><img src="images/one-branch-01-720.webp" srcset="images/one-branch-01-720.webp 720w, images/one-branch-01-1600.webp 1600w" sizes="(min-width:900px) 32vw, 78vw" width="1600" height="2400" alt="Teak sideboard with a branch in a white vase and a wishbone chair" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>One Branch</strong>
+                <span>2024, Highgate</span>
+                <span>Oiled teak, paper cord, clay plaster</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="room room--contemporary-classic" id="room-contemporary-classic" data-wall="contemporary-classic" aria-labelledby="h-contemporary-classic">
+        <h3 id="h-contemporary-classic"><span>Room 3</span> Contemporary Classic</h3>
+        <div class="designer">
+          <div class="designer__portrait"><img src="images/designer-elise-marrow-720.webp" srcset="images/designer-elise-marrow-720.webp 720w, images/designer-elise-marrow-1600.webp 1600w" sizes="(min-width:900px) 24vw, 58vw" width="1600" height="2000" alt="Portrait of a woman in a black roll-neck with her arms folded" loading="lazy" decoding="async"></div>
+          <div class="designer__text">
+            <h4>Elise Marrow</h4>
+            <p>Elise restores period houses for people who live in the present. She repairs the cornice first, then chooses furniture that would have shocked the first owner.</p><p>She keeps a drawer of plaster fragments and knows the address of each one.</p>
+            <p class="note">Example designer. Name and biography are invented.</p>
+          </div>
+        </div>
+        <ul class="hang">
+          <li class="work work--white-cornice">
+            <a class="work__link" href="#white-cornice" aria-haspopup="dialog">
+              <span class="frame"><img src="images/white-cornice-01-720.webp" srcset="images/white-cornice-01-720.webp 720w, images/white-cornice-01-1600.webp 1600w" sizes="(min-width:900px) 56vw, 100vw" width="1600" height="1068" alt="Tan leather sofa in front of white panelled walls and glazed doors, with a green tiled stove" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>White Cornice</strong>
+                <span>2022, Marylebone</span>
+                <span>Restored plaster, oak herringbone, tan leather</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--salon-hang">
+            <a class="work__link" href="#salon-hang" aria-haspopup="dialog">
+              <span class="frame"><img src="images/salon-hang-01-720.webp" srcset="images/salon-hang-01-720.webp 720w, images/salon-hang-01-1600.webp 1600w" sizes="(min-width:900px) 24vw, 68vw" width="1600" height="2133" alt="Sitting room with a large woven pendant, gilt mirror and framed photographs" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>The Salon Hang</strong>
+                <span>2023, Bloomsbury</span>
+                <span>Oak parquet, gilt mirror, striped cotton</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+          <li class="work work--three-hearths">
+            <a class="work__link" href="#three-hearths" aria-haspopup="dialog">
+              <span class="frame"><img src="images/three-hearths-01-720.webp" srcset="images/three-hearths-01-720.webp 720w, images/three-hearths-01-1600.webp 1600w" sizes="(min-width:900px) 32vw, 84vw" width="1600" height="2396" alt="Cream panelled room with a carved fireplace, ornate mirror and branching brass light" loading="lazy" decoding="async"></span>
+              <span class="label">
+                <strong>Three Hearths</strong>
+                <span>2024, Notting Hill</span>
+                <span>Carved limestone, veined marble, suede</span>
+                <span class="label__open">View this work</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="services" id="services" data-wall="white" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <article class="service service--res">
+        <div class="frame"><img src="images/service-residential-720.webp" srcset="images/service-residential-720.webp 720w, images/service-residential-1600.webp 1600w" sizes="(min-width:900px) 40vw, 86vw" width="1600" height="2396" alt="Tall pale room with a wooden dining table, two chairs and flowers" loading="lazy" decoding="async"></div>
+        <div><h3>Residential</h3><p>Whole homes or single rooms, from first layout to the last lamp. We draw the plans, choose the materials and stay on site until it is right.</p></div>
+      </article>
+      <article class="service service--com">
+        <div class="frame"><img src="images/service-commercial-720.webp" srcset="images/service-commercial-720.webp 720w, images/service-commercial-1600.webp 1600w" sizes="(min-width:900px) 24vw, 62vw" width="1600" height="2400" alt="Café corner with a wooden table, leather-seated chairs and a bare bulb" loading="lazy" decoding="async"></div>
+        <div><h3>Commercial</h3><p>Cafés, shops and small offices. Places that need to work hard on a Monday and still feel like somewhere you chose to be.</p></div>
+      </article>
+      <article class="service service--sty">
+        <div class="frame"><img src="images/service-styling-720.webp" srcset="images/service-styling-720.webp 720w, images/service-styling-1600.webp 1600w" sizes="(min-width:900px) 24vw, 54vw" width="1600" height="2400" alt="Ring-shaped ceramic vase on a round wooden table" loading="lazy" decoding="async"></div>
+        <div><h3>Styling</h3><p>No building work. We edit what you own, find the few pieces that are missing and place everything in a day or two.</p></div>
+      </article>
+    </section>
+
+    <section class="process" id="process" data-wall="white" aria-labelledby="process-title">
+      <h2 id="process-title">From first visit to handover</h2>
+      <ol>
+        <li><h3>First visit</h3><p>We come to you, measure up and talk. Mostly we listen to how you use the place now.</p></li>
+        <li><h3>Concept</h3><p>You see a plan, a palette and real samples on a table. We change it together until it fits.</p></li>
+        <li><h3>Making</h3><p>Builders, joiners and suppliers work from our drawings. You get one contact and one weekly update.</p></li>
+        <li><h3>Handover</h3><p>We hang the last picture, make the beds and give you the keys, with a book of every finish we used.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" data-wall="white" aria-labelledby="contact-title">
+      <div class="contact__info">
+        <h2 id="contact-title">Tell us about your walls</h2>
+        <dl>
+          <div><dt>Telephone</dt><dd><a href="tel:+442079460142">020 7946 0142</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:hello@salastudio.example">hello@salastudio.example</a></dd></div>
+          <div><dt>Area</dt><dd>Bermondsey, London SE1</dd></div>
+        </dl>
+        <p class="note">Example contact details. They do not reach anyone.</p>
+      </div>
+      <form id="enquiry" action="#contact" method="dialog" novalidate>
+        <p class="note" id="form-note">Demonstration form. Nothing you type is sent or stored.</p>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="off" required aria-describedby="e-name"><p class="error" id="e-name"></p></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="off" required aria-describedby="e-email"><p class="error" id="e-email"></p></div>
+        <div class="field"><label for="f-type">Type of project</label><select id="f-type" name="type" required aria-describedby="e-type"><option value="">Choose one</option><option>Residential</option><option>Commercial</option><option>Styling</option></select><p class="error" id="e-type"></p></div>
+        <div class="field"><label for="f-budget">Budget</label><select id="f-budget" name="budget" required aria-describedby="e-budget"><option value="">Choose one</option><option>Under £25,000</option><option>£25,000 to £75,000</option><option>£75,000 to £200,000</option><option>Over £200,000</option><option>Not sure yet</option></select><p class="error" id="e-budget"></p></div>
+        <div class="field field--wide"><label for="f-designer">Preferred designer</label><select id="f-designer" name="designer"><option>No preference</option><option>Ruan Calder</option><option>Idris Halden</option><option>Elise Marrow</option></select></div>
+        <div class="field field--wide"><label for="f-msg">About the space <span>(optional)</span></label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+        <button class="button" type="submit">Try the enquiry form</button>
+        <p class="done" id="done" role="status" tabindex="-1"></p>
+        <noscript><p class="note">This demonstration needs JavaScript. No data is sent either way.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Concept project by Kairo Labs. Not a real studio. Stock photography.</p>
+    <details><summary>Photo credits</summary><p>Photographs from Pexels by <a href="https://www.pexels.com/@andreaedavis/">Andrea Davis</a>, <a href="https://www.pexels.com/@angelica-reyn-35454765/">Angelica Reyn</a>, <a href="https://www.pexels.com/@anthonyshkraba-production/">ANTONI SHKRABA production</a>, <a href="https://www.pexels.com/@charlotte-may/">Charlotte May</a>, <a href="https://www.pexels.com/@cottonbro/">cottonbro studio</a>, <a href="https://www.pexels.com/@cup-of-couple/">Cup of Couple</a>, <a href="https://www.pexels.com/@kseniachernaya/">Ksenia Chernaya</a>, <a href="https://www.pexels.com/@artbovich/">Max Vakhtbovych</a>, <a href="https://www.pexels.com/@pnw-prod/">PNW Production</a>, <a href="https://www.pexels.com/@polina-kovaleva/">Polina</a>, <a href="https://www.pexels.com/@pro5-vn-1368185933/">Pro5 vn</a>, <a href="https://www.pexels.com/@vince/">Vincent Rivaud</a>, <a href="https://www.pexels.com/@yulia-goncharuk-126543511/">Yulia Goncharuk</a>. The full list, photo by photo, is in <a href="images/credits.md">credits.md</a>.</p></details>
+  </footer>
+
+  <dialog class="sheet" id="print-works" data-wall="industrial" aria-labelledby="print-works-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-industrial" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of The Print Works">
+          <li class="slide"><img src="images/print-works-01-720.webp" srcset="images/print-works-01-720.webp 720w, images/print-works-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Long brick-walled living room with a wooden table, hanging shelves and a red rug" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/print-works-02-720.webp" srcset="images/print-works-02-720.webp 720w, images/print-works-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="Dining table beside a brick wall with a white pendant lamp" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/print-works-03-720.webp" srcset="images/print-works-03-720.webp 720w, images/print-works-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Tan armchair and dark cabinet against exposed brick" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/print-works-04-720.webp" srcset="images/print-works-04-720.webp 720w, images/print-works-04-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Armchair, small stool and wall shelves full of books on a brick wall" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 4</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="print-works-title">The Print Works</h2>
+        <p class="sheet__desc">A former printing floor turned into one long living space. The brick stayed as we found it. Shelving hangs from the wall so the floor runs clear from the dining table to the garden doors, and a single red rug marks where to sit.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Ruan Calder</dd></div>
+          <div><dt>Year</dt><dd>2023</dd></div>
+          <div><dt>Area</dt><dd>Bermondsey, SE1</dd></div>
+          <div><dt>Size</dt><dd>128 m²</dd></div>
+          <div><dt>Materials</dt><dd>Exposed brick, walnut, wool rug, enamelled steel</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Ruan Calder">Ask for Ruan</a><a href="#map-room" data-work>Next: Map Room</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="map-room" data-wall="industrial" aria-labelledby="map-room-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-industrial" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of Map Room">
+          <li class="slide"><img src="images/map-room-01-720.webp" srcset="images/map-room-01-720.webp 720w, images/map-room-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1068" alt="Framed antique map above a black buttoned leather sofa on a brick wall" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/map-room-02-720.webp" srcset="images/map-room-02-720.webp 720w, images/map-room-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1068" alt="Brick living room with a leather sofa, armchairs, tall plants and a fireplace" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/map-room-03-720.webp" srcset="images/map-room-03-720.webp 720w, images/map-room-03-1600.webp 1440w" sizes="(min-width:900px) 60vw, 100vw" width="1440" height="1922" alt="Detail of steel shelving with books beside a lit brick wall" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="map-room-title">Map Room</h2>
+        <p class="sheet__desc">The client owned one good map and wanted a room for it. It hangs between two black wall lights, above a buttoned leather sofa. Everything else in the room sits lower and darker, so the eye goes to the map first.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Ruan Calder</dd></div>
+          <div><dt>Year</dt><dd>2021</dd></div>
+          <div><dt>Area</dt><dd>Shoreditch, E2</dd></div>
+          <div><dt>Size</dt><dd>94 m²</dd></div>
+          <div><dt>Materials</dt><dd>Reclaimed brick, black leather, blackened steel, aged pine</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Ruan Calder">Ask for Ruan</a><a href="#graphite" data-work>Next: Graphite</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="graphite" data-wall="industrial" aria-labelledby="graphite-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-industrial" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of Graphite">
+          <li class="slide"><img src="images/graphite-01-720.webp" srcset="images/graphite-01-720.webp 720w, images/graphite-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1074" alt="Tabby cat asleep on a green velvet sofa, beside a dark kitchen and an oak-framed doorway" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/graphite-02-720.webp" srcset="images/graphite-02-720.webp 720w, images/graphite-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1120" alt="Dark grey kitchen with slatted wooden stools and round oak pendants" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/graphite-03-720.webp" srcset="images/graphite-03-720.webp 720w, images/graphite-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2241" alt="Detail of the counter, slatted stools and oak disc lights" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="graphite-title">Graphite</h2>
+        <p class="sheet__desc">A compact warehouse flat where the kitchen disappears into dark panelling. Slatted oak stools tuck under the counter. One green velvet sofa carries all the colour in the home, and the cat approved it.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Ruan Calder</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+          <div><dt>Area</dt><dd>Hackney Wick, E9</dd></div>
+          <div><dt>Size</dt><dd>76 m²</dd></div>
+          <div><dt>Materials</dt><dd>Graphite panels, smoked oak, green velvet, blackened steel</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Ruan Calder">Ask for Ruan</a><a href="#print-works" data-work>Next: The Print Works</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="low-light" data-wall="japandi" aria-labelledby="low-light-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-japandi" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of Low Light">
+          <li class="slide"><img src="images/low-light-01-720.webp" srcset="images/low-light-01-720.webp 720w, images/low-light-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="Carved wooden stool with a sprig in a glass beside a white linen bed" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/low-light-02-720.webp" srcset="images/low-light-02-720.webp 720w, images/low-light-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2294" alt="Bare white bedroom with a low bed and a wooden chair" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/low-light-03-720.webp" srcset="images/low-light-03-720.webp 720w, images/low-light-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2322" alt="Grey vase on a tree-trunk stool beside rumpled white linen" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/low-light-04-720.webp" srcset="images/low-light-04-720.webp 720w, images/low-light-04-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2021" alt="Brown crumpled paper artwork above a bed in a band of sunlight" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 4</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="low-light-title">Low Light</h2>
+        <p class="sheet__desc">A north-facing bedroom that gets one hour of direct sun. We kept the walls bare to catch it. The bed sits close to the floor, with a carved stool as a bedside table and a sheet of crumpled paper as the only picture.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Idris Halden</dd></div>
+          <div><dt>Year</dt><dd>2023</dd></div>
+          <div><dt>Area</dt><dd>Peckham, SE15</dd></div>
+          <div><dt>Size</dt><dd>48 m²</dd></div>
+          <div><dt>Materials</dt><dd>Washed linen, solid elm, lime paint, handmade paper</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Idris Halden">Ask for Idris</a><a href="#quiet-pine" data-work>Next: Quiet Pine</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="quiet-pine" data-wall="japandi" aria-labelledby="quiet-pine-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-japandi" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of Quiet Pine">
+          <li class="slide"><img src="images/quiet-pine-01-720.webp" srcset="images/quiet-pine-01-720.webp 720w, images/quiet-pine-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Round-backed wooden chair and pine cabinet under a framed drawing" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/quiet-pine-02-720.webp" srcset="images/quiet-pine-02-720.webp 720w, images/quiet-pine-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2189" alt="Bright room with a black tray table in front and pine cabinet behind" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/quiet-pine-03-720.webp" srcset="images/quiet-pine-03-720.webp 720w, images/quiet-pine-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Black tray table with dried stems in a white vase and dark pebbles" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="quiet-pine-title">Quiet Pine</h2>
+        <p class="sheet__desc">A first flat on a careful budget. One plain pine cabinet hides everything the owners use each day. The chair, the cushion and the dried stems are the only things left on show.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Idris Halden</dd></div>
+          <div><dt>Year</dt><dd>2022</dd></div>
+          <div><dt>Area</dt><dd>Walthamstow, E17</dd></div>
+          <div><dt>Size</dt><dd>62 m²</dd></div>
+          <div><dt>Materials</dt><dd>Untreated pine, bent plywood, undyed wool, stoneware</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Idris Halden">Ask for Idris</a><a href="#one-branch" data-work>Next: One Branch</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="one-branch" data-wall="japandi" aria-labelledby="one-branch-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-japandi" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of One Branch">
+          <li class="slide"><img src="images/one-branch-01-720.webp" srcset="images/one-branch-01-720.webp 720w, images/one-branch-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2400" alt="Teak sideboard with a branch in a white vase and a wishbone chair" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/one-branch-02-720.webp" srcset="images/one-branch-02-720.webp 720w, images/one-branch-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="Red-leaved branch and stacked books on a teak sideboard against a pale wall" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/one-branch-03-720.webp" srcset="images/one-branch-03-720.webp 720w, images/one-branch-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="Blossom branch, cups and a wishbone chair against a pale wall" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="one-branch-title">One Branch</h2>
+        <p class="sheet__desc">A sitting room arranged around a sideboard the family already loved. The plaster behind it was mixed a shade warmer than white. The branch changes with the season, and nothing else has to.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Idris Halden</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+          <div><dt>Area</dt><dd>Highgate, N6</dd></div>
+          <div><dt>Size</dt><dd>85 m²</dd></div>
+          <div><dt>Materials</dt><dd>Oiled teak, paper cord, clay plaster, porcelain</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Idris Halden">Ask for Idris</a><a href="#low-light" data-work>Next: Low Light</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="white-cornice" data-wall="contemporary-classic" aria-labelledby="white-cornice-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-contemporary-classic" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of White Cornice">
+          <li class="slide"><img src="images/white-cornice-01-720.webp" srcset="images/white-cornice-01-720.webp 720w, images/white-cornice-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1068" alt="Tan leather sofa in front of white panelled walls and glazed doors, with a green tiled stove" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/white-cornice-02-720.webp" srcset="images/white-cornice-02-720.webp 720w, images/white-cornice-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2396" alt="White bay window with ornate plasterwork and herringbone floor" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/white-cornice-03-720.webp" srcset="images/white-cornice-03-720.webp 720w, images/white-cornice-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2396" alt="White wall panel with decorative moulding and pale herringbone floor" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="white-cornice-title">White Cornice</h2>
+        <p class="sheet__desc">Eight layers of paint came off before the mouldings were crisp again. After that the walls needed nothing. A low tan sofa and two slim armchairs sit well clear of them, beside the original green tiled stove.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Elise Marrow</dd></div>
+          <div><dt>Year</dt><dd>2022</dd></div>
+          <div><dt>Area</dt><dd>Marylebone, W1</dd></div>
+          <div><dt>Size</dt><dd>164 m²</dd></div>
+          <div><dt>Materials</dt><dd>Restored plaster, oak herringbone, tan leather, glazed tile</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Elise Marrow">Ask for Elise</a><a href="#salon-hang" data-work>Next: The Salon Hang</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="salon-hang" data-wall="contemporary-classic" aria-labelledby="salon-hang-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-contemporary-classic" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of The Salon Hang">
+          <li class="slide"><img src="images/salon-hang-01-720.webp" srcset="images/salon-hang-01-720.webp 720w, images/salon-hang-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2133" alt="Sitting room with a large woven pendant, gilt mirror and framed photographs" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/salon-hang-02-720.webp" srcset="images/salon-hang-02-720.webp 720w, images/salon-hang-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1991" alt="Two striped armchairs on parquet facing a fireplace and a wall of frames" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/salon-hang-03-720.webp" srcset="images/salon-hang-03-720.webp 720w, images/salon-hang-03-1600.webp 1361w" sizes="(min-width:900px) 60vw, 100vw" width="1361" height="1572" alt="Detail of the woven pendant lamp and framed photographs" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="salon-hang-title">The Salon Hang</h2>
+        <p class="sheet__desc">A reception room for a couple who collect photographs. The frames hang close together, salon style, around a gilt mirror. A wide woven lampshade brings the high ceiling back down to the conversation.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Elise Marrow</dd></div>
+          <div><dt>Year</dt><dd>2023</dd></div>
+          <div><dt>Area</dt><dd>Bloomsbury, WC1</dd></div>
+          <div><dt>Size</dt><dd>142 m²</dd></div>
+          <div><dt>Materials</dt><dd>Oak parquet, gilt mirror, striped cotton, woven pendant</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Elise Marrow">Ask for Elise</a><a href="#three-hearths" data-work>Next: Three Hearths</a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="three-hearths" data-wall="contemporary-classic" aria-labelledby="three-hearths-title">
+    <div class="sheet__inner">
+      <a class="sheet__close" href="#room-contemporary-classic" data-close>Close</a>
+      <div class="viewer">
+        <ul class="viewer__track" tabindex="0" aria-label="Photographs of Three Hearths">
+          <li class="slide"><img src="images/three-hearths-01-720.webp" srcset="images/three-hearths-01-720.webp 720w, images/three-hearths-01-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2396" alt="Cream panelled room with a carved fireplace, ornate mirror and branching brass light" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/three-hearths-02-720.webp" srcset="images/three-hearths-02-720.webp 720w, images/three-hearths-02-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2397" alt="Suede armchair beside a stepped white fireplace and an arched niche" loading="lazy" decoding="async"></li>
+          <li class="slide"><img src="images/three-hearths-03-720.webp" srcset="images/three-hearths-03-720.webp 720w, images/three-hearths-03-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="2133" alt="Marble fireplace filled with candles next to a pale lounge chair" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="viewer__bar">
+          <button type="button" data-step="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+          <p class="viewer__count" aria-live="polite"><span data-now>1</span> of 3</p>
+          <button type="button" data-step="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="sheet__text">
+        <h2 id="three-hearths-title">Three Hearths</h2>
+        <p class="sheet__desc">A tall house with a fireplace on each floor. We gave every hearth its own character, from ornate to nearly blank, and held them together with one family of chalky off-whites.</p>
+        <dl>
+          <div><dt>Designer</dt><dd>Elise Marrow</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+          <div><dt>Area</dt><dd>Notting Hill, W11</dd></div>
+          <div><dt>Size</dt><dd>210 m²</dd></div>
+          <div><dt>Materials</dt><dd>Carved limestone, veined marble, suede, pale oak</dd></div>
+        </dl>
+        <p class="note">Example project. The home, the client and the figures are invented.</p>
+        <p class="sheet__links"><a href="#contact" data-designer="Elise Marrow">Ask for Elise</a><a href="#white-cornice" data-work>Next: White Cornice</a></p>
+      </div>
+    </div>
+  </dialog>
+  <script src="script.js" defer></script>
+</body>
+</html>
